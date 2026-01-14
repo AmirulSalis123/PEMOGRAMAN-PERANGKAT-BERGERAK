@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "68136560554",
+    "project_id": "warungajib-1d642",
+    "storage_bucket": "warungajib-1d642.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:68136560554:android:7582b15a36f42ca6412dd3",
+        "android_client_info": {
+          "package_name": "com.example.warung_ajib_new"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "68136560554-2diq7hcq601dts83sb7amv8ku6l83obg.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCz9vhOI7uDCMpEhT6tGvuH_MZn75TkotM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "68136560554-2diq7hcq601dts83sb7amv8ku6l83obg.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
